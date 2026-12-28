@@ -26,4 +26,4 @@ rayon = "1.10"
 # loaded first by a thread other than Python's main one -- Studio's first
 # masked request, an orchestrator's worker -- mimalloc 3 crashed the process
 # in the next thread to allocate. Masking is as fast under either.
-mimalloc = { version = "0.1", default-features = false, features = ["v2"] }
+mimalloc = { version = "3.7", default-features = false, features = ["v2"] }
